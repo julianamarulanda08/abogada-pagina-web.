@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios Jurídicos - Tatiana Arias Londoño</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      background-color: #000;
+      color: #d4af37;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #d4af37;
+      animation: balanceo 3s infinite ease-in-out;
+    }
+
+    @keyframes balanceo {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(5deg); }
+      75% { transform: rotate(-5deg); }
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #d4af37;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    section {
+      padding: 80px 50px;
+      text-align: center;
+    }
+
+    section h1, section h2 {
+      margin-bottom: 20px;
+      color: #d4af37;
+    }
+
+    .intro {
+      font-size: 18px;
+      max-width: 800px;
+      margin: auto;
+      color: #ccc;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.8);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .card p {
+      color: #ccc;
+    }
+
+    /* Beneficios */
+    .beneficios {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 40px;
+    }
+
+    .beneficio {
+      background: #111;
+      padding: 20px;
+      border-radius: 12px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    }
+
+    .beneficio h4 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    /* Tabla de precios */
+    table {
+      width: 90%;
+      margin: 50px auto;
+      border-collapse: collapse;
+      background: #111;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 15px;
+      border: 1px solid #444;
+    }
+
+    th {
+      background: #d4af37;
+      color: #000;
+    }
+
+    td {
+      color: #ccc;
+    }
+
+    /* Botón */
+    .cta {
+      margin-top: 40px;
+    }
+
+    .cta a {
+      background: #d4af37;
+      color: #000;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: background 0.3s;
+    }
+
+    .cta a:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">⚖️ Tatiana Arias</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="index.html#quien-soy">Quién Soy</a>
+      <a href="productos.html">Productos</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Encabezado -->
+  <section>
+    <h1>Servicios Jurídicos</h1>
+    <p class="intro">
+      Con más de 10 años de experiencia en derecho inmobiliario, ofrezco soluciones legales integrales que garantizan seguridad y confianza en cada proceso.
+    </p>
+  </section>
+
+  <!-- Servicios -->
+  <section>
+    <h2>Áreas de Práctica</h2>
+    <div class="productos">
+      <div class="card">
+        <h3>Compraventa de Inmuebles</h3>
+        <p>Asesoría completa en la compra y venta de bienes inmuebles.</p>
+      </div>
+      <div class="card">
+        <h3>Contratos</h3>
+        <p>Redacción y revisión de contratos de arrendamiento y promesas de compraventa.</p>
+      </div>
+      <div class="card">
+        <h3>Defensa Legal</h3>
+        <p>Representación en litigios relacionados con propiedad y sector inmobiliario.</p>
+      </div>
+      <div class="card">
+        <h3>Due Diligence</h3>
+        <p>Análisis jurídico de títulos y antecedentes de propiedades.</p>
+      </div>
+      <div class="card">
+        <h3>Asesoría a Empresas</h3>
+        <p>Acompañamiento a constructoras e inmobiliarias en proyectos urbanísticos.</p>
+      </div>
+      <div class="card">
+        <h3>Regularización</h3>
+        <p>Gestión de sucesiones, saneamiento de bienes inmuebles y trámites notariales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section>
+    <h2>¿Por qué elegir mis servicios?</h2>
+    <div class="beneficios">
+      <div class="beneficio">
+        <h4>✔️ Experiencia</h4>
+        <p>Más de una década acompañando a clientes en procesos inmobiliarios.</p>
+      </div>
+      <div class="beneficio">
+        <h4>✔️ Confianza</h4>
+        <p>Trato cercano y personalizado, siempre con ética profesional.</p>
+      </div>
+      <div class="beneficio">
+        <h4>✔️ Resultados</h4>
+        <p>Casos exitosos que garantizan tranquilidad jurídica.</p>
+      </div>
+      <div class="beneficio">
+        <h4>✔️ Transparencia</h4>
+        <p>Claridad en costos, procesos y tiempos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabla de planes -->
+  <section>
+    <h2>Planes de Asesoría</h2>
+    <table>
+      <tr>
+        <th>Plan</th>
+        <th>Incluye</th>
+        <th>Precio</th>
+      </tr>
+      <tr>
+        <td>Básico</td>
+        <td>Consulta legal inicial y revisión de un contrato</td>
+        <td>$300.000 COP</td>
+      </tr>
+      <tr>
+        <td>Intermedio</td>
+        <td>Asesoría continua por un mes en temas inmobiliarios</td>
+        <td>$900.000 COP</td>
+      </tr>
+      <tr>
+        <td>Premium</td>
+        <td>Acompañamiento integral en proyectos o litigios</td>
+        <td>A convenir</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <a href="index.html#contacto">📞 Solicitar Asesoría</a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Tatiana Arias Londoño - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
